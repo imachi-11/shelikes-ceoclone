@@ -1,0 +1,156 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --background: 0 0% 100%;
+    --foreground: 0 0% 20%;
+    --card: 0 0% 100%;
+    --card-foreground: 0 0% 20%;
+    --popover: 0 0% 100%;
+    --popover-foreground: 0 0% 20%;
+    --primary: 355 100% 71%;
+    --primary-foreground: 0 0% 100%;
+    --secondary: 162 50% 66%;
+    --secondary-foreground: 0 0% 20%;
+    --muted: 30 50% 98%;
+    --muted-foreground: 0 0% 45%;
+    --accent: 195 55% 78%;
+    --accent-foreground: 0 0% 20%;
+    --destructive: 0 84% 60%;
+    --destructive-foreground: 0 0% 100%;
+    --border: 30 20% 90%;
+    --input: 30 20% 90%;
+    --ring: 355 100% 71%;
+    --radius: 0.75rem;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+  body {
+    @apply bg-background-cream text-text-primary antialiased;
+  }
+  h1, h2, h3, h4, h5, h6 {
+    @apply font-bold;
+  }
+}
+
+@layer components {
+  /* CTAボタンスタイル */
+  .btn-cta {
+    @apply bg-gradient-cta text-white font-bold py-4 px-8 rounded-full
+           shadow-pink transition-all duration-300 ease-out
+           hover:transform hover:-translate-y-1 hover:shadow-lg
+           active:transform active:translate-y-0;
+  }
+
+  /* セクションタイトル */
+  .section-title {
+    @apply text-2xl md:text-3xl font-bold text-text-primary text-center
+           relative inline-block;
+  }
+
+  /* セクションタイトルの下線装飾 */
+  .section-title-underline {
+    @apply absolute -bottom-2 left-1/2 -translate-x-1/2
+           w-16 h-1 bg-primary rounded-full;
+  }
+
+  /* カード基本スタイル */
+  .card-base {
+    @apply bg-white rounded-2xl shadow-soft p-6
+           transition-all duration-300 ease-out
+           hover:shadow-soft-lg hover:-translate-y-1;
+  }
+
+  /* ミントグリーン枠のカード */
+  .card-mint {
+    @apply bg-white rounded-2xl border-2 border-secondary p-6
+           shadow-mint;
+  }
+
+  /* ピンク枠のカード */
+  .card-pink {
+    @apply bg-white rounded-2xl border-2 border-primary-light p-6
+           shadow-pink;
+  }
+
+  /* バッジスタイル */
+  .badge-no1 {
+    @apply inline-flex items-center justify-center
+           bg-gradient-cta text-white text-sm font-bold
+           px-4 py-2 rounded-full shadow-pink;
+  }
+
+  /* フェードインアニメーション用クラス */
+  .animate-on-scroll {
+    @apply opacity-0 translate-y-5;
+  }
+
+  .animate-on-scroll.is-visible {
+    @apply animate-fade-in-up;
+  }
+
+  /* 手書き風テキスト */
+  .handwriting {
+    @apply font-handwriting text-primary;
+  }
+
+  /* グラデーション背景セクション */
+  .section-gradient {
+    @apply bg-gradient-hero;
+  }
+
+  /* ミント背景セクション */
+  .section-mint {
+    @apply bg-background-mint-light;
+  }
+
+  /* ピンク背景セクション */
+  .section-pink {
+    @apply bg-background-pink-light;
+  }
+}
+
+@layer utilities {
+  /* テキストグラデーション */
+  .text-gradient {
+    @apply bg-gradient-cta bg-clip-text text-transparent;
+  }
+
+  /* スクロールスムース */
+  .scroll-smooth {
+    scroll-behavior: smooth;
+  }
+
+  /* コンテナ最大幅 */
+  .container-narrow {
+    @apply max-w-screen-md mx-auto px-4;
+  }
+
+  .container-wide {
+    @apply max-w-screen-lg mx-auto px-4;
+  }
+}
+
+/* スクロールバーのカスタマイズ */
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: #f1f1f1;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #FFB5BC;
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #FF6B7A;
+}

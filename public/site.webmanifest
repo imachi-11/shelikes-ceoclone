@@ -1,0 +1,21 @@
+{
+  "name": "SHElikes - 女性向けキャリアスクール",
+  "short_name": "SHElikes",
+  "description": "私らしい働き方を叶える女性向けキャリアスクール",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#FFFBF7",
+  "theme_color": "#FF6B7A",
+  "icons": [
+    {
+      "src": "/android-chrome-192x192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "/android-chrome-512x512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}

@@ -1,0 +1,45 @@
+// Prisma スキーマファイル
+// データベース設定と モデル定義
+
+generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  provider = "sqlite"
+  url      = env("DATABASE_URL")
+}
+
+// お問い合わせフォーム用モデル
+model Contact {
+  id        Int      @id @default(autoincrement())
+  name      String   // お名前
+  email     String   // メールアドレス
+  phone     String?  // 電話番号（任意）
+  message   String   // お問い合わせ内容
+  createdAt DateTime @default(now())
+  updatedAt DateTime @updatedAt
+}
+
+// 無料体験申し込み用モデル
+model TrialApplication {
+  id            Int      @id @default(autoincrement())
+  name          String   // お名前
+  email         String   // メールアドレス
+  phone         String   // 電話番号
+  preferredDate String?  // 希望日時
+  occupation    String?  // 現在のご職業
+  interest      String?  // 興味のあるコース
+  source        String?  // 流入元
+  createdAt     DateTime @default(now())
+  updatedAt     DateTime @updatedAt
+}
+
+// メールマガジン購読者用モデル
+model NewsletterSubscriber {
+  id        Int      @id @default(autoincrement())
+  email     String   @unique // メールアドレス
+  isActive  Boolean  @default(true)
+  createdAt DateTime @default(now())
+  updatedAt DateTime @updatedAt
+}
