@@ -15,7 +15,7 @@ interface SectionTitleProps {
 
 /**
  * セクションタイトルコンポーネント
- * 各セクションの見出しを統一的に表示
+ * 各セクションの見出しを統一的に表示（明朝体）
  */
 export function SectionTitle({
   title,
@@ -42,7 +42,7 @@ export function SectionTitle({
     <div className={cn('mb-8 md:mb-12', alignClass[align], className)}>
       <h2
         className={cn(
-          'text-2xl md:text-3xl font-bold text-text-primary relative inline-block',
+          'text-2xl md:text-3xl font-bold text-text-primary relative inline-block font-serif',
           titleClassName
         )}
       >

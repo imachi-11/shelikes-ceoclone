@@ -1,55 +1,54 @@
-import { HeroSection } from "@/components/sections/HeroSection"
-import { CampaignBanner } from "@/components/sections/CampaignBanner"
-import { PainPointsSection } from "@/components/sections/PainPointsSection"
-import { FeaturesSection } from "@/components/sections/FeaturesSection"
-import { AchievementsSection } from "@/components/sections/AchievementsSection"
-import { CoursesSection } from "@/components/sections/CoursesSection"
-import { TestimonialsSection } from "@/components/sections/TestimonialsSection"
-import { PricingSection } from "@/components/sections/PricingSection"
-import { CTASection } from "@/components/sections/CTASection"
-import { FAQSection } from "@/components/sections/FAQSection"
-import { Footer } from "@/components/layout/Footer"
-import { FloatingBanner } from "@/components/common/FloatingBanner"
-import { JsonLd, organizationJsonLd, courseJsonLd, faqJsonLd } from "@/components/common/JsonLd"
+import { HeroSection } from '@/components/sections/HeroSection'
+import { PainPointsSection } from '@/components/sections/PainPointsSection'
+import { SNSLessonsSection } from '@/components/sections/SNSLessonsSection'
+import { ManagerSupportSection } from '@/components/sections/ManagerSupportSection'
+import { InstructorsSection } from '@/components/sections/InstructorsSection'
+import { DealAcquisitionSection } from '@/components/sections/DealAcquisitionSection'
+import { CommunitySection } from '@/components/sections/CommunitySection'
+import { OtherValuesSection } from '@/components/sections/OtherValuesSection'
+import { AchievementsSection } from '@/components/sections/AchievementsSection'
+import { ClosingSection } from '@/components/sections/ClosingSection'
+import { Footer } from '@/components/layout/Footer'
+import { FloatingBanner } from '@/components/common/FloatingBanner'
+import { Sidebar } from '@/components/layout/Sidebar'
 
 export default function Home() {
   return (
     <>
-      {/* 構造化データ */}
-      <JsonLd data={organizationJsonLd} />
-      <JsonLd data={courseJsonLd} />
-      <JsonLd data={faqJsonLd} />
+      {/* 左右の固定サイドパネル（デスクトップのみ） */}
+      <Sidebar />
 
-      <main className="min-h-screen">
-        {/* ヒーローセクション */}
+      {/* メインコンテンツ（中央400px） */}
+      <main className="relative z-10 min-h-screen w-full max-w-[400px] mx-auto">
+        {/* ① ファーストビュー */}
         <HeroSection />
 
-        {/* キャンペーンバナー */}
-        <CampaignBanner />
-
-        {/* 悩み共感セクション */}
+        {/* ② 共感パート */}
         <PainPointsSection />
 
-        {/* 特徴・メリットセクション */}
-        <FeaturesSection />
+        {/* ③ 提供価値①：3ヶ月間の徹底SNSレッスン */}
+        <SNSLessonsSection />
 
-        {/* 実績セクション */}
+        {/* ④ 提供価値②：マネージャーの伴走支援 */}
+        <ManagerSupportSection />
+
+        {/* ⑤ 提供価値③：トップ講師陣 */}
+        <InstructorsSection />
+
+        {/* ⑥ 提供価値④：案件獲得まで設計 */}
+        <DealAcquisitionSection />
+
+        {/* ⑦ 提供価値⑤：コミュニティ会 */}
+        <CommunitySection />
+
+        {/* その他の提供価値 */}
+        <OtherValuesSection />
+
+        {/* ⑧ 実績パート */}
         <AchievementsSection />
 
-        {/* コース紹介セクション */}
-        <CoursesSection />
-
-        {/* 受講生の声セクション */}
-        <TestimonialsSection />
-
-        {/* 料金セクション */}
-        <PricingSection />
-
-        {/* CTAセクション */}
-        <CTASection />
-
-        {/* FAQセクション */}
-        <FAQSection />
+        {/* ⑨ クロージング */}
+        <ClosingSection />
 
         {/* フッター */}
         <Footer />

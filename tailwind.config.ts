@@ -9,37 +9,47 @@ const config: Config = {
   ],
   theme: {
     extend: {
-      // ブランドカラー定義
+      // ブランドカラー定義（ウォームトーン）
       colors: {
-        // プライマリ（コーラルピンク）
+        // プライマリ（コーラルピンク/テラコッタ）
         primary: {
-          DEFAULT: '#FF6B7A',
-          light: '#FFB5BC',
-          dark: '#E55A68',
+          DEFAULT: '#E8836B',
+          light: '#F2B5A7',
+          dark: '#C46B55',
         },
-        // セカンダリ（ミントグリーン）
+        // セカンダリ（テラコッタ）
         secondary: {
-          DEFAULT: '#7DD3C0',
-          light: '#B8EAE0',
-          dark: '#5DBBA7',
+          DEFAULT: '#C67B5C',
+          light: '#DABA9E',
+          dark: '#A66548',
         },
-        // アクセント（パステルブルー）
-        accent: {
-          blue: '#A8D5E5',
-          'blue-light': '#D4EEF6',
+        // ウォームカラー
+        warm: {
+          beige: '#F5E6DE',
+          ivory: '#FFFDF5',
+          greige: '#EDE8E4',
+          cream: '#FFF8F2',
         },
         // 背景色
         background: {
-          beige: '#FFF9F5',
-          cream: '#FFFBF7',
-          'pink-light': '#FFF0F2',
-          'mint-light': '#E8F8F5',
+          DEFAULT: '#FFFDF5',
+          beige: '#FFF5EE',
+          cream: '#FFFDF5',
+          greige: '#F0EDED',
+          'pink-light': '#FFF0EC',
+          'blue-grey': '#E8EDF0',
         },
-        // テキストカラー
+        // テキストカラー（ダークブラウン系）
         text: {
-          primary: '#333333',
-          secondary: '#666666',
-          muted: '#999999',
+          primary: '#3D2F2A',
+          secondary: '#6B5B54',
+          muted: '#9A8E88',
+        },
+        // ゴールド（実績セクション用）
+        gold: {
+          DEFAULT: '#D4A853',
+          light: '#F0DCA0',
+          dark: '#B8922E',
         },
         // shadcn/ui 用
         border: 'hsl(var(--border))',
@@ -65,14 +75,15 @@ const config: Config = {
       },
       // グラデーション
       backgroundImage: {
-        'gradient-hero': 'linear-gradient(135deg, #FFE5E8 0%, #E5F4F8 50%, #FFF5E5 100%)',
-        'gradient-cta': 'linear-gradient(135deg, #FF6B7A 0%, #FF8A95 100%)',
-        'gradient-mint': 'linear-gradient(135deg, #7DD3C0 0%, #B8EAE0 100%)',
+        'gradient-hero': 'linear-gradient(135deg, #FFFDF5 0%, #F5E6DE 50%, #FFF0EC 100%)',
+        'gradient-cta': 'linear-gradient(135deg, #E8836B 0%, #C67B5C 100%)',
+        'gradient-gold': 'linear-gradient(135deg, #D4A853 0%, #F0DCA0 50%, #D4A853 100%)',
+        'gradient-warm': 'linear-gradient(135deg, #FFF5EE 0%, #F5E6DE 100%)',
       },
       // フォントファミリー
       fontFamily: {
         sans: ['var(--font-noto-sans-jp)', 'Hiragino Kaku Gothic ProN', 'sans-serif'],
-        serif: ['Georgia', 'serif'],
+        serif: ['var(--font-noto-serif-jp)', 'Georgia', 'serif'],
         handwriting: ['var(--font-caveat)', 'cursive'],
       },
       // ボーダー半径
@@ -132,10 +143,11 @@ const config: Config = {
       },
       // ボックスシャドウ
       boxShadow: {
-        soft: '0 4px 20px rgba(0, 0, 0, 0.08)',
-        'soft-lg': '0 8px 30px rgba(0, 0, 0, 0.12)',
-        pink: '0 4px 20px rgba(255, 107, 122, 0.25)',
-        mint: '0 4px 20px rgba(125, 211, 192, 0.25)',
+        soft: '0 4px 20px rgba(61, 47, 42, 0.06)',
+        'soft-lg': '0 8px 30px rgba(61, 47, 42, 0.10)',
+        coral: '0 4px 20px rgba(232, 131, 107, 0.25)',
+        warm: '0 4px 20px rgba(198, 123, 92, 0.20)',
+        gold: '0 4px 20px rgba(212, 168, 83, 0.25)',
       },
     },
   },
